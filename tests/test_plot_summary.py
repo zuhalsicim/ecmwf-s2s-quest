@@ -2,10 +2,19 @@
 
 from __future__ import annotations
 
+import importlib.util
 import json
 from pathlib import Path
 
-from scripts.plot_summary import OUT_SVG, SUMMARY_JSON, render_summary_svg
+_SCRIPT_PATH = Path(__file__).resolve().parents[1] / "scripts" / "plot_summary.py"
+_SPEC = importlib.util.spec_from_file_location("plot_summary", _SCRIPT_PATH)
+assert _SPEC is not None and _SPEC.loader is not None
+_PLOT_MOD = importlib.util.module_from_spec(_SPEC)
+_SPEC.loader.exec_module(_PLOT_MOD)
+
+OUT_SVG = _PLOT_MOD.OUT_SVG
+SUMMARY_JSON = _PLOT_MOD.SUMMARY_JSON
+render_summary_svg = _PLOT_MOD.render_summary_svg
 
 
 def test_loyo_summary_invariants() -> None:
