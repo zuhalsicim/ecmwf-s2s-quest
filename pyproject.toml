@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecmwf-s2s-quest"
+version = "0.1.0"
+description = "Strictly causal, leave-one-year-out cross-validated sub-seasonal quintile forecast baseline for the ECMWF AI Weather Quest (DJF 2026/2027)."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+authors = [{ name = "Zuhal Karadavut" }]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+ecmwf = [
+    "AI-WQ-package>=3.37",
+    "xarray>=2024.1",
+    "netcdf4>=1.6",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

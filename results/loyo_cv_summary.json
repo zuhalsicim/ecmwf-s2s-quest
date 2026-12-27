@@ -1,0 +1,170 @@
+{
+  "fc_start_date": "20261224",
+  "team": "karadavut",
+  "model": "zks2sbaseline",
+  "results": {
+    "tas_p1": {
+      "loyo_rpss": 0.035,
+      "mean_yr_rpss": 0.03414,
+      "median_yr_rpss": 0.02334,
+      "positive_years": "17/21",
+      "config": {
+        "trend": true,
+        "pers": true,
+        "tele": true,
+        "lam": 40.0,
+        "sig": 1.05,
+        "blend": 0.9
+      },
+      "live_stats": {
+        "min": 0.02067,
+        "max": 0.86571,
+        "mean_by_quintile": [
+          0.1614,
+          0.157,
+          0.1664,
+          0.1918,
+          0.3233
+        ],
+        "max_sum_err": 4.440892098500626e-16,
+        "any_nan": false
+      }
+    },
+    "tas_p2": {
+      "loyo_rpss": 0.02954,
+      "mean_yr_rpss": 0.02909,
+      "median_yr_rpss": 0.03248,
+      "positive_years": "19/21",
+      "config": {
+        "trend": false,
+        "pers": true,
+        "tele": true,
+        "lam": 60.0,
+        "sig": 1.0,
+        "blend": 0.85
+      },
+      "live_stats": {
+        "min": 0.03055,
+        "max": 0.79432,
+        "mean_by_quintile": [
+          0.1567,
+          0.1665,
+          0.184,
+          0.2068,
+          0.2861
+        ],
+        "max_sum_err": 4.440892098500626e-16,
+        "any_nan": false
+      }
+    },
+    "mslp_p1": {
+      "loyo_rpss": 0.01993,
+      "mean_yr_rpss": 0.01971,
+      "median_yr_rpss": 0.02468,
+      "positive_years": "15/21",
+      "config": {
+        "trend": true,
+        "pers": true,
+        "tele": false,
+        "lam": 30.0,
+        "sig": 1.05,
+        "blend": 0.9
+      },
+      "live_stats": {
+        "min": 0.05315,
+        "max": 0.50667,
+        "mean_by_quintile": [
+          0.2033,
+          0.1936,
+          0.1907,
+          0.1942,
+          0.2182
+        ],
+        "max_sum_err": 4.440892098500626e-16,
+        "any_nan": false
+      }
+    },
+    "mslp_p2": {
+      "loyo_rpss": 0.04433,
+      "mean_yr_rpss": 0.04311,
+      "median_yr_rpss": 0.04904,
+      "positive_years": "16/21",
+      "config": {
+        "trend": true,
+        "pers": true,
+        "tele": true,
+        "lam": 40.0,
+        "sig": 1.05,
+        "blend": 0.9
+      },
+      "live_stats": {
+        "min": 0.02561,
+        "max": 0.7308,
+        "mean_by_quintile": [
+          0.1995,
+          0.179,
+          0.1821,
+          0.1937,
+          0.2456
+        ],
+        "max_sum_err": 4.440892098500626e-16,
+        "any_nan": false
+      }
+    },
+    "pr_p1": {
+      "loyo_rpss": 0.01665,
+      "mean_yr_rpss": 0.01662,
+      "median_yr_rpss": 0.01632,
+      "positive_years": "21/21",
+      "config": {
+        "trend": false,
+        "pers": true,
+        "tele": true,
+        "lam": 150.0,
+        "sig": 1.0,
+        "blend": 0.6
+      },
+      "live_stats": {
+        "min": 0.08,
+        "max": 0.49689,
+        "mean_by_quintile": [
+          0.2117,
+          0.2103,
+          0.1936,
+          0.1813,
+          0.2032
+        ],
+        "max_sum_err": 4.440892098500626e-16,
+        "any_nan": false
+      }
+    },
+    "pr_p2": {
+      "loyo_rpss": 0.01904,
+      "mean_yr_rpss": 0.01883,
+      "median_yr_rpss": 0.01722,
+      "positive_years": "21/21",
+      "config": {
+        "trend": false,
+        "pers": true,
+        "tele": true,
+        "lam": 150.0,
+        "sig": 1.0,
+        "blend": 0.6
+      },
+      "live_stats": {
+        "min": 0.08,
+        "max": 0.49358,
+        "mean_by_quintile": [
+          0.2132,
+          0.2103,
+          0.1932,
+          0.1801,
+          0.2032
+        ],
+        "max_sum_err": 4.440892098500626e-16,
+        "any_nan": false
+      }
+    }
+  },
+  "elapsed_s": 260.74
+}

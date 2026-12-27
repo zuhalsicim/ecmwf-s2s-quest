@@ -1,0 +1,44 @@
+[
+  {
+    "key": "tas_p1",
+    "filename": "tas_20261224_p1_karadavut_zks2sbaseline.nc",
+    "loyo_rpss": 0.035,
+    "checked": true,
+    "submitted": true
+  },
+  {
+    "key": "tas_p2",
+    "filename": "tas_20261224_p2_karadavut_zks2sbaseline.nc",
+    "loyo_rpss": 0.02954,
+    "checked": true,
+    "submitted": true
+  },
+  {
+    "key": "mslp_p1",
+    "filename": "mslp_20261224_p1_karadavut_zks2sbaseline.nc",
+    "loyo_rpss": 0.01993,
+    "checked": true,
+    "submitted": true
+  },
+  {
+    "key": "mslp_p2",
+    "filename": "mslp_20261224_p2_karadavut_zks2sbaseline.nc",
+    "loyo_rpss": 0.04433,
+    "checked": true,
+    "submitted": true
+  },
+  {
+    "key": "pr_p1",
+    "filename": "pr_20261224_p1_karadavut_zks2sbaseline.nc",
+    "loyo_rpss": 0.01665,
+    "checked": true,
+    "submitted": true
+  },
+  {
+    "key": "pr_p2",
+    "filename": "pr_20261224_p2_karadavut_zks2sbaseline.nc",
+    "loyo_rpss": 0.01904,
+    "checked": true,
+    "submitted": true
+  }
+]
