@@ -14,6 +14,8 @@ This baseline stays strictly causal and avoids post-initialization leakage:
 
 ## 21-Year Leave-One-Year-Out Cross-Validation (2005 to 2025)
 
+![21-Winter LOYO RPSS and Live Quintile Calibration](docs/loyo_rpss_summary.svg)
+
 Evaluated with ECMWF's exact area-weighted RPSS (`cos(lat)` weighting, `land_sea_mask >= 0.5` for `tas` and `pr`, global for `mslp`, exact 20-year fold-local quintile thresholds):
 
 | Variable | Lead Period | Target Week | LOYO Pooled RPSS | Positive Winters | Selected Predictors |

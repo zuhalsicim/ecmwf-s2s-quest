@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-label="ECMWF AI Weather Quest 21-winter LOYO RPSS and live quintile calibration">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0f172a; }
+  .title { font-size: 16px; font-weight: 700; }
+  .subtitle { font-size: 12px; fill: #475569; }
+  .panel { font-size: 13px; font-weight: 600; }
+  .label { font-size: 11px; fill: #334155; }
+  .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+  .tick { font-size: 10px; fill: #64748b; }
+</style>
+<rect x="0" y="0" width="980" height="420" fill="#ffffff" rx="8"/>
+<text x="24" y="30" class="title">ECMWF AI Weather Quest (20261224) - karadavut/zks2sbaseline</text>
+<text x="24" y="48" class="subtitle">Strictly causal baseline (inputs &lt;= 2026-12-20): 21-winter LOYO RPSS (2005-2025) and live DJF 2026/2027 quintile shifts</text>
+<text x="24" y="76" class="panel">A. 21-Winter LOYO Pooled RPSS (vs 0.000 climatology)</text>
+<line x1="135.0" y1="86" x2="135.0" y2="348" stroke="#475569" stroke-width="1.4"/>
+<text x="135.0" y="366" text-anchor="middle" class="tick">0.00</text>
+<line x1="187.0" y1="86" x2="187.0" y2="348" stroke="#e2e8f0" stroke-width="1"/>
+<text x="187.0" y="366" text-anchor="middle" class="tick">0.01</text>
+<line x1="239.0" y1="86" x2="239.0" y2="348" stroke="#e2e8f0" stroke-width="1"/>
+<text x="239.0" y="366" text-anchor="middle" class="tick">0.02</text>
+<line x1="291.0" y1="86" x2="291.0" y2="348" stroke="#e2e8f0" stroke-width="1"/>
+<text x="291.0" y="366" text-anchor="middle" class="tick">0.03</text>
+<line x1="343.0" y1="86" x2="343.0" y2="348" stroke="#e2e8f0" stroke-width="1"/>
+<text x="343.0" y="366" text-anchor="middle" class="tick">0.04</text>
+<line x1="395.0" y1="86" x2="395.0" y2="348" stroke="#e2e8f0" stroke-width="1"/>
+<text x="395.0" y="366" text-anchor="middle" class="tick">0.05</text>
+<text x="265.0" y="382" text-anchor="middle" class="tick">Pooled LOYO RPSS (higher is better)</text>
+<text x="127" y="110" text-anchor="end" class="label">tas P1 (d19-25)</text>
+<rect x="135" y="96" width="182.0" height="22" fill="#2563eb" rx="3" opacity="0.9"/>
+<text x="323.0" y="111" class="val">+0.0350 (17/21)</text>
+<text x="127" y="154" text-anchor="end" class="label">tas P2 (d26-32)</text>
+<rect x="135" y="140" width="153.6" height="22" fill="#3b82f6" rx="3" opacity="0.9"/>
+<text x="294.6" y="155" class="val">+0.0295 (19/21)</text>
+<text x="127" y="198" text-anchor="end" class="label">mslp P1 (d19-25)</text>
+<rect x="135" y="184" width="103.6" height="22" fill="#0f766e" rx="3" opacity="0.9"/>
+<text x="244.6" y="199" class="val">+0.0199 (15/21)</text>
+<text x="127" y="242" text-anchor="end" class="label">mslp P2 (d26-32)</text>
+<rect x="135" y="228" width="230.5" height="22" fill="#14b8a6" rx="3" opacity="0.9"/>
+<text x="371.5" y="243" class="val">+0.0443 (16/21)</text>
+<text x="127" y="286" text-anchor="end" class="label">pr P1 (d19-25)</text>
+<rect x="135" y="272" width="86.6" height="22" fill="#7c3aed" rx="3" opacity="0.9"/>
+<text x="227.6" y="287" class="val">+0.0167 (21/21)</text>
+<text x="127" y="330" text-anchor="end" class="label">pr P2 (d26-32)</text>
+<rect x="135" y="316" width="99.0" height="22" fill="#8b5cf6" rx="3" opacity="0.9"/>
+<text x="240.0" y="331" class="val">+0.0190 (21/21)</text>
+<text x="520" y="76" class="panel">B. Live 20261224 Mean Quintile Probabilities (vs 0.20 uniform)</text>
+<rect x="545" y="92" width="405" height="256" fill="#f8fafc" stroke="#e2e8f0" rx="4"/>
+<line x1="545" y1="316.0" x2="950" y2="316.0" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="539" y="319.0" text-anchor="end" class="tick">0.15</text>
+<line x1="545" y1="262.7" x2="950" y2="262.7" stroke="#0f172a" stroke-width="1.1" stroke-dasharray="5,4"/>
+<text x="539" y="265.7" text-anchor="end" class="tick">0.20</text>
+<line x1="545" y1="209.3" x2="950" y2="209.3" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="539" y="212.3" text-anchor="end" class="tick">0.25</text>
+<line x1="545" y1="156.0" x2="950" y2="156.0" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="539" y="159.0" text-anchor="end" class="tick">0.30</text>
+<line x1="545" y1="102.7" x2="950" y2="102.7" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="539" y="105.7" text-anchor="end" class="tick">0.35</text>
+<text x="581.0" y="364" text-anchor="middle" class="label">Q1</text>
+<text x="664.2" y="364" text-anchor="middle" class="label">Q2</text>
+<text x="747.5" y="364" text-anchor="middle" class="label">Q3</text>
+<text x="830.8" y="364" text-anchor="middle" class="label">Q4</text>
+<text x="914.0" y="364" text-anchor="middle" class="label">Q5</text>
+<text x="747.5" y="380" text-anchor="middle" class="tick">Official 20-year quintile bins (Q1 lowest, Q5 highest)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="581.0,303.8 664.2,308.5 747.5,298.5 830.8,271.4 914.0,131.1"/>
+<circle cx="581.0" cy="303.8" r="3.2" fill="#2563eb"/>
+<circle cx="664.2" cy="308.5" r="3.2" fill="#2563eb"/>
+<circle cx="747.5" cy="298.5" r="3.2" fill="#2563eb"/>
+<circle cx="830.8" cy="271.4" r="3.2" fill="#2563eb"/>
+<circle cx="914.0" cy="131.1" r="3.2" fill="#2563eb"/>
+<polyline fill="none" stroke="#3b82f6" stroke-width="2.2" stroke-dasharray="4,3" points="581.0,308.9 664.2,298.4 747.5,279.7 830.8,255.4 914.0,170.8"/>
+<circle cx="581.0" cy="308.9" r="3.2" fill="#3b82f6"/>
+<circle cx="664.2" cy="298.4" r="3.2" fill="#3b82f6"/>
+<circle cx="747.5" cy="279.7" r="3.2" fill="#3b82f6"/>
+<circle cx="830.8" cy="255.4" r="3.2" fill="#3b82f6"/>
+<circle cx="914.0" cy="170.8" r="3.2" fill="#3b82f6"/>
+<polyline fill="none" stroke="#0f766e" stroke-width="2.2" points="581.0,259.1 664.2,269.5 747.5,272.6 830.8,268.9 914.0,243.3"/>
+<circle cx="581.0" cy="259.1" r="3.2" fill="#0f766e"/>
+<circle cx="664.2" cy="269.5" r="3.2" fill="#0f766e"/>
+<circle cx="747.5" cy="272.6" r="3.2" fill="#0f766e"/>
+<circle cx="830.8" cy="268.9" r="3.2" fill="#0f766e"/>
+<circle cx="914.0" cy="243.3" r="3.2" fill="#0f766e"/>
+<polyline fill="none" stroke="#14b8a6" stroke-width="2.2" stroke-dasharray="4,3" points="581.0,263.2 664.2,285.1 747.5,281.8 830.8,269.4 914.0,214.0"/>
+<circle cx="581.0" cy="263.2" r="3.2" fill="#14b8a6"/>
+<circle cx="664.2" cy="285.1" r="3.2" fill="#14b8a6"/>
+<circle cx="747.5" cy="281.8" r="3.2" fill="#14b8a6"/>
+<circle cx="830.8" cy="269.4" r="3.2" fill="#14b8a6"/>
+<circle cx="914.0" cy="214.0" r="3.2" fill="#14b8a6"/>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.2" points="581.0,250.2 664.2,251.7 747.5,269.5 830.8,282.6 914.0,259.3"/>
+<circle cx="581.0" cy="250.2" r="3.2" fill="#7c3aed"/>
+<circle cx="664.2" cy="251.7" r="3.2" fill="#7c3aed"/>
+<circle cx="747.5" cy="269.5" r="3.2" fill="#7c3aed"/>
+<circle cx="830.8" cy="282.6" r="3.2" fill="#7c3aed"/>
+<circle cx="914.0" cy="259.3" r="3.2" fill="#7c3aed"/>
+<polyline fill="none" stroke="#8b5cf6" stroke-width="2.2" stroke-dasharray="4,3" points="581.0,248.6 664.2,251.7 747.5,269.9 830.8,283.9 914.0,259.3"/>
+<circle cx="581.0" cy="248.6" r="3.2" fill="#8b5cf6"/>
+<circle cx="664.2" cy="251.7" r="3.2" fill="#8b5cf6"/>
+<circle cx="747.5" cy="269.9" r="3.2" fill="#8b5cf6"/>
+<circle cx="830.8" cy="283.9" r="3.2" fill="#8b5cf6"/>
+<circle cx="914.0" cy="259.3" r="3.2" fill="#8b5cf6"/>
+<line x1="520" y1="378" x2="538" y2="378" stroke="#2563eb" stroke-width="2.4"/>
+<text x="544" y="382" class="tick">tas P1</text>
+<line x1="670" y1="378" x2="688" y2="378" stroke="#3b82f6" stroke-width="2.4" stroke-dasharray="4,2"/>
+<text x="694" y="382" class="tick">tas P2</text>
+<line x1="820" y1="378" x2="838" y2="378" stroke="#0f766e" stroke-width="2.4"/>
+<text x="844" y="382" class="tick">mslp P1</text>
+<line x1="520" y1="394" x2="538" y2="394" stroke="#14b8a6" stroke-width="2.4" stroke-dasharray="4,2"/>
+<text x="544" y="398" class="tick">mslp P2</text>
+<line x1="670" y1="394" x2="688" y2="394" stroke="#7c3aed" stroke-width="2.4"/>
+<text x="694" y="398" class="tick">pr P1</text>
+<line x1="820" y1="394" x2="838" y2="394" stroke="#8b5cf6" stroke-width="2.4" stroke-dasharray="4,2"/>
+<text x="844" y="398" class="tick">pr P2</text>
+</svg>
