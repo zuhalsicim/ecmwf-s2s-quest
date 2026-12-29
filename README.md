@@ -1,5 +1,12 @@
 # ecmwf-s2s-quest
 
+<p>
+  <a href="https://github.com/zuhalsicim/ecmwf-s2s-quest/actions/workflows/ci.yml"><img src="https://github.com/zuhalsicim/ecmwf-s2s-quest/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://codecov.io/gh/zuhalsicim/ecmwf-s2s-quest"><img src="https://codecov.io/gh/zuhalsicim/ecmwf-s2s-quest/graph/badge.svg" alt="Codecov"></a>
+  <a href="https://codespaces.new/zuhalsicim/ecmwf-s2s-quest"><img src="https://img.shields.io/badge/Open_in-GitHub_Codespaces-black?logo=github" alt="Open in GitHub Codespaces"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache-2.0"></a>
+</p>
+
 Strictly causal, leave-one-year-out cross-validated sub-seasonal quintile forecast baseline for the [ECMWF AI Weather Quest](https://aiweatherquest.ecmwf.int/) (DJF 2026/2027 cycle, team `karadavut`, model `zks2sbaseline`).
 
 ## Design
